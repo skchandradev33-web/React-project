@@ -31,6 +31,7 @@ const FormHandle = () => {
           placeholder="Enter your name"
           value={FormData.name}
           onChange={handleChange}
+          
         />
 
         <br />

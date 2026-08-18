@@ -1,5 +1,6 @@
 import axios from 'axios';
 import React, { useEffect, useState } from 'react';
+import ChildDataPass from './ChildDataPass';
 
 const Table = () => {
   const [student, setStudent] = useState([]);
@@ -19,6 +20,7 @@ const Table = () => {
   },[]);
 
   return (
+    <>
     <div>
       {/* <button onClick={getStudentsDetails}>Products</button> */}
 
@@ -50,6 +52,8 @@ const Table = () => {
         </tbody>
       </table>
     </div>
+    <ChildDataPass  props={student}/>
+    </>
   );
 };
 

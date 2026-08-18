@@ -3,10 +3,13 @@
 // import { useState } from 'react'
 // import reactLogo from './assets/react.svg'
 
-import { Route, Routes } from "react-router-dom";
+import { Form, Route, Routes } from "react-router-dom";
 import Home from './components/navbar/Home'
 import LinkPage from './components/navbar/LinkPage'
 import Dropdown from './components/navbar/Dropdown'
+import FormHandle from './form/Form';
+import ToDoList from './components/todo/ToDoList';
+import NewForm from './components/NewForm'
 
 // import viteLogo from './assets/vite.svg'
 // import heroImg from './assets/hero.png'
@@ -81,7 +84,11 @@ function App() {
 
 
 <>
+<FormHandle/>
+<ToDoList/>
+<NewForm  />
 <Routes>
+
 
 <Route path="/" 
 element={<Home/>}  />
@@ -92,6 +99,8 @@ element={<LinkPage/>}  />
 
 <Route path="/Dropdown"
 element={<Dropdown/>}  />
+
+
 
 
 </Routes>
